@@ -1,0 +1,32 @@
+# EATC Web Platform — Eastern Alliance Transport Company
+
+
+## 📌 Project Overview
+The EATC Web Platform is an integrated, enterprise-grade solution designed to digitalize and streamline the logistical and operational workflows for the Eastern Alliance Transport Company. By transition from legacy manual processes to an automated web infrastructure, the platform optimizes fleet utilization, simplifies client booking mechanisms, and provides centralized administrative oversight.
+
+## 🛠️ Tech Stack & Core Infrastructure
+* **Backend Architecture:** PHP / Java (Server-side logic and session handling)
+* **Frontend Interface:** HTML5, CSS3, JavaScript (Dynamic UI rendering)
+* **Database Management:** MySQL (Relational database structure with strict integrity constraints)
+* **Environment & Testing:** Localhost server environment with strict multi-role authentication protocols
+
+## ⚙️ System Architecture & Subsystems
+As the **Systems Analyst**, I architected the platform into 3 core operational subsystems, mapped to a centralized relational database:
+
+### 1. Truck Booking Subsystem
+* Implemented dynamic validation logic to process and handle client transportation requests.
+* Designed automated constraint checking to prevent scheduling and capacity conflicts.
+
+### 2. Fleet Tracking Subsystem
+* Configured structural database tables to log and monitor vehicle availability, maintenance states, and assignment history.
+* Established relationship mapping between drivers, regional terminals, and active commercial trucks.
+
+### 3. Admin Control Center
+* Engineered a secure, multi-role access control dashboard allowing authorized personnel to manage system configurations.
+* Created data view pipelines for generating operational reports on reservations and fleet metrics.
+
+## 📈 System Analysis & Engineering Deliverables
+
+* **Database Optimization:** Successfully modeled and deployed a relational MySQL database structure, achieving 3NF (Third Normal Form) normalization to completely eliminate data redundancy and anomalies.
+* **Workflow Automation:** Re-engineered the transport reservation lifecycle, successfully shifting 100% of manual scheduling workflows into automated database-driven transactions.
+* **Requirements Traceability:** Conducted thorough system analysis to translate high-level business logic from stakeholders into concrete, functional software and architectural specifications.
